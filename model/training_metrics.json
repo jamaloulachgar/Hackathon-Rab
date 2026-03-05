@@ -1,0 +1,19 @@
+{
+  "test_accuracy": 0.8220720887184143,
+  "test_top3_accuracy": 0.8939189314842224,
+  "test_loss": 2.1471025943756104,
+  "training_date": "20260303_154410",
+  "img_size": 224,
+  "classes": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "mosaic_virus",
+    "septoria_leaf_spot",
+    "target_spot",
+    "twospotted_spider_mite",
+    "yellow_leaf_curl_virus"
+  ]
+}

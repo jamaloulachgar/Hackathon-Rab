@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.bak
+
+# Environnement virtuel
+.venv/
+env/
+venv/
+
+# Données et modèles volumineux
+data/
+model/*.h5
+model/*.tflite
+model/*.keras
+model/training_history_*.png
+model/evaluation/
+*.log
+
+# VS Code
+.vscode/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.DS_Store

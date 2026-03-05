@@ -1,0 +1,329 @@
+{
+  "bacterial_spot": {
+    "name_fr": "Tache Bactérienne",
+    "name_ar": "البقعة البكتيرية",
+    "pathogen": "Xanthomonas campestris pv. vesicatoria",
+    "severity": "high",
+    "description": "Maladie bactérienne causant des lésions nécrotiques sur feuilles, tiges et fruits. Se propage rapidement en conditions humides.",
+    "symptoms": [
+      "Petites taches aqueuses sur feuilles",
+      "Taches devenant brunes/noires avec halo jaune",
+      "Défoliation prématurée",
+      "Lésions sur fruits (aspect rugueux)"
+    ],
+    "conditions": "Température 24-30°C, forte humidité, pluies fréquentes",
+    "treatment": {
+      "bio": [
+        "Bouillie bordelaise (sulfate de cuivre) 20g/L - appliquer tous les 7-10 jours",
+        "Hydroxyde de cuivre - traitement préventif",
+        "Éliminer et brûler les plants infectés"
+      ],
+      "chimique": [
+        "Streptomycine (si disponible localement)",
+        "Cuivre oxychloride 50% WP - 2.5 kg/ha"
+      ],
+      "prevention": [
+        "Utiliser des semences certifiées saines",
+        "Rotation des cultures (3 ans minimum)",
+        "Éviter l'arrosage par aspersion",
+        "Espacer les plants pour aération"
+      ]
+    },
+    "urgency": "urgent",
+    "color": "#e74c3c"
+  },
+  "early_blight": {
+    "name_fr": "Alternariose (Brûlure Précoce)",
+    "name_ar": "اللفحة المبكرة",
+    "pathogen": "Alternaria solani",
+    "severity": "medium",
+    "description": "Maladie fongique très commune affectant les tomates en fin de saison. Commence par les feuilles du bas.",
+    "symptoms": [
+      "Taches brunes circulaires avec anneaux concentriques (aspect cible)",
+      "Taches entourées d'un halo jaune",
+      "Débute sur feuilles âgées (bas de la plante)",
+      "Peut affecter les tiges et les fruits"
+    ],
+    "conditions": "Températures 24-29°C, humidité élevée, plants stressés",
+    "treatment": {
+      "bio": [
+        "Bouillie bordelaise 20g/L - toutes les 7-14 jours",
+        "Bicarbonate de potassium (solution à 1%)",
+        "Huile de neem diluée"
+      ],
+      "chimique": [
+        "Mancozèbe 80% WP - 2 kg/ha",
+        "Chlorothalonil - selon dosage fabricant",
+        "Azoxystrobine + Difénoconazole"
+      ],
+      "prevention": [
+        "Tailler les feuilles basses régulièrement",
+        "Mulching pour éviter éclaboussures sol",
+        "Fertilisation équilibrée (éviter excès azote)",
+        "Arroser tôt le matin"
+      ]
+    },
+    "urgency": "moderate",
+    "color": "#e67e22"
+  },
+  "healthy": {
+    "name_fr": "Plant Sain",
+    "name_ar": "نبتة صحية",
+    "pathogen": null,
+    "severity": "none",
+    "description": "Votre plant de tomate est en bonne santé ! Continuez vos bonnes pratiques culturales.",
+    "symptoms": [],
+    "conditions": "N/A",
+    "treatment": {
+      "bio": [],
+      "chimique": [],
+      "prevention": [
+        "Maintenir une irrigation régulière et modérée",
+        "Fertiliser équilibrément (NPK)",
+        "Surveiller régulièrement l'apparition de symptômes",
+        "Assurer une bonne aération entre plants"
+      ]
+    },
+    "urgency": "none",
+    "color": "#27ae60"
+  },
+  "late_blight": {
+    "name_fr": "Mildiou (Brûlure Tardive)",
+    "name_ar": "اللفحة المتأخرة",
+    "pathogen": "Phytophthora infestans",
+    "severity": "critical",
+    "description": "La maladie la plus dévastatrice de la tomate. Peut détruire une récolte entière en 1-2 semaines. Urgence maximale.",
+    "symptoms": [
+      "Grandes taches huileuses vert-olive sur feuilles",
+      "Duvet blanc/gris sur face inférieure des feuilles",
+      "Brunissement rapide et nécrose des tiges",
+      "Fruits avec taches brunes dures et irrégulières"
+    ],
+    "conditions": "Température 10-25°C, humidité >90%, brouillard fréquent",
+    "treatment": {
+      "bio": [
+        "Bouillie bordelaise IMMÉDIATEMENT - 30g/L",
+        "Hydroxyde de cuivre - traitement intensif toutes les 5-7 jours",
+        "Éliminer IMMÉDIATEMENT tous plants infectés (ne pas composter)"
+      ],
+      "chimique": [
+        "Métalaxyl + Mancozèbe (Ridomil Gold) - traitement urgent",
+        "Cymoxanil + Mancozèbe",
+        "Propamocarbe hydrochloride"
+      ],
+      "prevention": [
+        "Variétés résistantes (Marmande, Ferline)",
+        "Traitements préventifs en saison humide",
+        "Éviter humidité nocturne sur feuillage",
+        "Destruction des débris végétaux en fin saison"
+      ]
+    },
+    "urgency": "critical",
+    "color": "#c0392b"
+  },
+  "leaf_mold": {
+    "name_fr": "Moisissure des Feuilles",
+    "name_ar": "عفن الأوراق",
+    "pathogen": "Passalora fulva (Cladosporium fulvum)",
+    "severity": "medium",
+    "description": "Maladie fongique typique des cultures sous serre. Rare en plein champ. Affecte principalement le feuillage.",
+    "symptoms": [
+      "Taches jaunes pâles sur face supérieure des feuilles",
+      "Feutrage brun-olive dense sur face inférieure",
+      "Feuilles qui jaunissent et tombent",
+      "Rarement sur fruits (rot brun de la tige)"
+    ],
+    "conditions": "Forte humidité (>85%), température 20-25°C, mauvaise ventilation (serres)",
+    "treatment": {
+      "bio": [
+        "Améliorer ventilation de la serre immédiatement",
+        "Bouillie bordelaise toutes les 7-10 jours",
+        "Sulfate de cuivre en poudre mouillable"
+      ],
+      "chimique": [
+        "Mancozèbe 80% WP",
+        "Thiram + Carbendazime",
+        "Myclobutanil (systémique)"
+      ],
+      "prevention": [
+        "Réduire humidité serre (ventilation, chauffage)",
+        "Éviter mouillage des feuilles",
+        "Tailler régulièrement pour aérer",
+        "Utiliser variétés résistantes (Cf genes)"
+      ]
+    },
+    "urgency": "moderate",
+    "color": "#8e44ad"
+  },
+  "mosaic_virus": {
+    "name_fr": "Virus de la Mosaïque",
+    "name_ar": "فيروس الموزاييك",
+    "pathogen": "Tomato Mosaic Virus (ToMV) / Tobacco Mosaic Virus (TMV)",
+    "severity": "high",
+    "description": "Virus systémique sans traitement curatif. La gestion repose uniquement sur la prévention et l'élimination des plants infectés.",
+    "symptoms": [
+      "Mosaïque verte claire/foncée sur feuilles",
+      "Déformation et cloquage des feuilles",
+      "Nanisme et croissance ralentie",
+      "Fruits déformés avec taches jaunes/brunes"
+    ],
+    "conditions": "Transmis par contact mécanique, outils, mains, pucerons",
+    "treatment": {
+      "bio": [
+        "AUCUN traitement curatif disponible",
+        "Éliminer et BRÛLER immédiatement les plants infectés",
+        "Désinfecter tous les outils (alcool à 70% ou eau de javel)"
+      ],
+      "chimique": [
+        "Lutte contre vecteurs (pucerons) : insecticides systémiques",
+        "Imidaclopride contre pucerons vecteurs"
+      ],
+      "prevention": [
+        "Semences certifiées virus-free",
+        "Variétés résistantes (gène Tm-2²)",
+        "Ne jamais fumer près des plants (tabac = source virus)",
+        "Contrôle strict des pucerons"
+      ]
+    },
+    "urgency": "urgent",
+    "color": "#d35400"
+  },
+  "septoria_leaf_spot": {
+    "name_fr": "Septoriose (Tache de Septoria)",
+    "name_ar": "تبقع سبتوريا",
+    "pathogen": "Septoria lycopersici",
+    "severity": "medium",
+    "description": "Maladie fongique commune causant des pertes foliaires importantes. Se propage du bas vers le haut de la plante.",
+    "symptoms": [
+      "Petites taches circulaires (3-6mm) gris-blanc avec bordure brune",
+      "Point noir visible au centre des taches (pycnides)",
+      "Jaunissement et chute des feuilles infectées",
+      "Débute toujours sur les feuilles basses"
+    ],
+    "conditions": "Humidité élevée, température 15-27°C, irrigation par aspersion",
+    "treatment": {
+      "bio": [
+        "Bouillie bordelaise 20g/L toutes les 7-10 jours",
+        "Sulfate de cuivre 50% WP",
+        "Éliminer feuilles infectées immédiatement"
+      ],
+      "chimique": [
+        "Mancozèbe 80% WP - 2 kg/ha",
+        "Chlorothalonil 75% WP",
+        "Tébuconazole (systémique)"
+      ],
+      "prevention": [
+        "Éviter arrosage sur feuillage",
+        "Mulching du sol",
+        "Rotation cultures 2-3 ans",
+        "Éliminer débris végétaux fin saison"
+      ]
+    },
+    "urgency": "moderate",
+    "color": "#7f8c8d"
+  },
+  "target_spot": {
+    "name_fr": "Tache Cible",
+    "name_ar": "البقعة المستهدفة",
+    "pathogen": "Corynespora cassiicola",
+    "severity": "medium",
+    "description": "Maladie fongique émergente touchant feuilles, tiges et fruits. Ressemble à l'alternariose mais avec des caractéristiques distinctes.",
+    "symptoms": [
+      "Taches brunes avec anneaux concentriques (aspect cible/bullseye)",
+      "Taches plus grandes que l'alternariose (>1cm)",
+      "Peut affecter fruits (taches concaves brunes)",
+      "Taches sur tiges également possibles"
+    ],
+    "conditions": "Température 24-32°C, humidité modérée à élevée",
+    "treatment": {
+      "bio": [
+        "Bouillie bordelaise préventive",
+        "Huile de neem en prévention",
+        "Éliminer feuilles et fruits infectés"
+      ],
+      "chimique": [
+        "Azoxystrobine + Difénoconazole (Amistar Top)",
+        "Pyraclostrobine + Boscalid",
+        "Mancozèbe en préventif"
+      ],
+      "prevention": [
+        "Bonne circulation d'air",
+        "Éviter stress hydrique",
+        "Tuteurage correct des plants",
+        "Surveiller dès le début de végétation"
+      ]
+    },
+    "urgency": "moderate",
+    "color": "#16a085"
+  },
+  "twospotted_spider_mite": {
+    "name_fr": "Acarien Tétranyque (Araignée Rouge)",
+    "name_ar": "أكاروس ثنائي النقطة",
+    "pathogen": "Tetranychus urticae",
+    "severity": "high",
+    "description": "Ravageur (acarien, pas une maladie fongique) causant des dégâts importants par succion de sève. Visible à l'œil nu avec loupe.",
+    "symptoms": [
+      "Ponctuations jaunes/blanches sur face supérieure des feuilles",
+      "Toile fine visible sous les feuilles et entre plants",
+      "Feuilles qui jaunissent, brunissent et tombent",
+      "Minuscules points rouges/orange visibles au revers"
+    ],
+    "conditions": "Temps chaud et sec (>30°C), faible humidité, stress hydrique",
+    "treatment": {
+      "bio": [
+        "Acaricides biologiques: Spinosad, Savon insecticide potassique",
+        "Huile de neem diluée (5ml/L) toutes les 5-7 jours",
+        "Augmentation humidité (acariens n'aiment pas humidité)",
+        "Lâchers d'acariens prédateurs (Phytoseiulus persimilis)"
+      ],
+      "chimique": [
+        "Abamectine 1.8% EC - 1L/ha",
+        "Bifenazate (Floramite)",
+        "Cyflumétofen - alterner pour éviter résistances"
+      ],
+      "prevention": [
+        "Irrigation régulière (éviter stress hydrique)",
+        "Pulvérisation d'eau sous les feuilles",
+        "Surveiller faces inférieures des feuilles",
+        "Éviter excès d'azote (favorise populations)"
+      ]
+    },
+    "urgency": "urgent",
+    "color": "#e74c3c"
+  },
+  "yellow_leaf_curl_virus": {
+    "name_fr": "Virus de l'Enroulement Jaune (TYLCV)",
+    "name_ar": "فيروس تجعد الأوراق الصفراء",
+    "pathogen": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "severity": "critical",
+    "description": "Virus dévastateur transmis par la mouche blanche (Bemisia tabaci). Pas de traitement curatif. Cause des pertes de rendement pouvant atteindre 100%.",
+    "symptoms": [
+      "Jaunissement des bords et entre-nervures des jeunes feuilles",
+      "Enroulement en cuillère des feuilles vers le haut",
+      "Nanisme sévère des plants infectés tôt",
+      "Inflorescences stériles, très peu de fruits"
+    ],
+    "conditions": "Transmis exclusivement par mouche blanche (Bemisia tabaci), temps chaud",
+    "treatment": {
+      "bio": [
+        "AUCUN traitement curatif disponible",
+        "Éliminer et DÉTRUIRE immédiatement les plants infectés",
+        "Contrôle urgent des mouches blanches : savon insecticide, huile de neem"
+      ],
+      "chimique": [
+        "Lutte contre Bemisia tabaci vecteur :",
+        "Imidaclopride en drench (systémique) dès plantation",
+        "Spirotetramat contre larves mouches blanches",
+        "Pyriproxyfen (régulateur croissance insectes)"
+      ],
+      "prevention": [
+        "Variétés résistantes/tolérantes (Ty-1, Ty-3 genes)",
+        "Filets insect-proof sur serres (50 mailles/cm²)",
+        "Pièges jaunes englués pour monitoring",
+        "Éliminer mauvaises herbes hôtes de la mouche blanche"
+      ]
+    },
+    "urgency": "critical",
+    "color": "#f39c12"
+  }
+}

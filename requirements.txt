@@ -1,0 +1,24 @@
+# AgriConnect - Dépendances Python
+# Installation: pip install -r requirements.txt
+
+# Interface & Visualisation
+streamlit>=1.32.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+numpy>=1.24.0
+plotly>=5.18.0
+
+# Machine Learning / Deep Learning
+tensorflow>=2.15.0
+# Alternative légère: tensorflow-lite (pour déploiement mobile uniquement)
+
+# Data & Utils
+pandas>=2.0.0
+scikit-learn>=1.3.0
+tqdm>=4.66.0
+
+# Vision & Traitement d'image
+opencv-python-headless>=4.8.0
+
+# Optionnel: Pour évaluation avancée
+seaborn>=0.13.0
